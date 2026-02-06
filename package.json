@@ -1,0 +1,43 @@
+{
+  "name": "password-expiry-lite",
+  "version": "1.0.0",
+  "description": "Dependency-free, adapter-driven password expiry engine for Node.js.",
+  "author": "Mkparu chisom <donchi4all@gmail.com>",
+  "main": "donsoft/src/index.js",
+  "types": "donsoft/src/index.d.ts",
+  "license": "MIT",
+  "keywords": [
+    "password",
+    "password-expiry",
+    "password-policy",
+    "security",
+    "auth",
+    "authentication",
+    "node",
+    "typescript",
+    "zero-dependency",
+    "adapter"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/donchi4all/password-expiry-lite.git"
+  },
+  "bugs": {
+    "url": "https://github.com/donchi4all/password-expiry-lite/issues"
+  },
+  "homepage": "https://github.com/donchi4all/password-expiry-lite#readme",
+  "files": [
+    "donsoft"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "pack": "npm pack",
+    "prepublishOnly": "npm run build"
+  },
+  "engines": {
+    "node": ">=17"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
